@@ -5,7 +5,7 @@
 [![DOI](https://img.shields.io/badge/article%20DOI-10.1016%2Fj.cageo.2026.106349-blue)](https://doi.org/10.1016/j.cageo.2026.106349)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19945908.svg)](https://doi.org/10.5281/zenodo.19945908)
 
-Developed by the [GLASS laboratory](https://www.danilodigenova.org/glass-laboratory/), CNR-ISSMC (now CNR-GEO), Rome, Italy  
+Developed by the [GLASS laboratory](https://www.danilodigenova.org/glass-laboratory/), CNR-GEO, Rome, Italy  
 ERC Consolidator Grant NANOVOLC (grant 101044772)  
 **Principal Investigator:** Danilo Di Genova — [danilo.digenova@cnr.it](mailto:danilo.digenova@cnr.it)
 
@@ -137,7 +137,7 @@ and the relevant model references for each module used (see the sidebar of the a
 
 ## 🔬 About GLASS laboratory
 
-The **GLASS laboratory** (Gateway Laboratory of Amorphous and Structured Solids and Melts) was established in 2023 in Rome with funding from the European Research Council (ERC) Consolidator Grant NANOVOLC (grant 101044772). GLASS operates within the National Research Council of Italy (CNR) at the Institute of Science, Technology and Sustainability for Ceramics (ISSMC).
+The **GLASS laboratory** (Gateway Laboratory of Amorphous and Structured Solids and Melts) was established in 2023 in Rome with funding from the European Research Council (ERC) Consolidator Grant NANOVOLC (grant 101044772). GLASS operates within the National Research Council of Italy (CNR) at the Institute of Geosciences (GEO).
 
 **Research focus:** physicochemical behaviour of silicate melts, magmas, and glasses, with emphasis on volcanic processes, eruption dynamics, and advanced materials design.
 

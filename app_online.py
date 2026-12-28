@@ -602,7 +602,7 @@ if mode == "🏠 Home":
 
     st.markdown("<div style='text-align:center'><span style='font-size:3em'>🌋</span></div>", unsafe_allow_html=True)
     st.title("MELVIS — MELt VIScosity")
-    st.markdown("*Volcanic melt viscosity platform developed by the [GLASS laboratory](https://www.danilodigenova.org/glass-laboratory/), CNR-ISSMC, Rome, Italy*")
+    st.markdown("*Volcanic melt viscosity platform developed by the [GLASS laboratory](https://www.danilodigenova.org/glass-laboratory/), CNR-GEO, Rome, Italy*")
     st.divider()
 
     _c1,_c2,_c3 = st.columns(3)
@@ -641,15 +641,6 @@ Each model includes a TAS diagram, reference composition, and Excel export of vi
     <small style="color:gray">CNR</small>
   </div>
   <div style="text-align:center">
-    <a href="https://www.issmc.cnr.it/en/" target="_blank">
-      <div style="background-color:white; padding:8px; border-radius:6px; display:inline-block;">
-        <img src="https://www.cnr.it/it/istituto/073/logo"
-             height="160" style="object-fit:contain; display:block;">
-      </div>
-    </a><br>
-    <small style="color:gray">CNR-ISSMC</small>
-  </div>
-  <div style="text-align:center">
     <a href="https://cordis.europa.eu/project/id/101044772" target="_blank">
       <div style="background-color:white; padding:8px; border-radius:6px; display:inline-block;">
         <img src="https://erc.europa.eu/sites/default/files/inline-images/HE%20logo.png"
@@ -670,13 +661,12 @@ established in **2023 in Rome** with funding from the **European Research Counci
 Consolidator Grant NANOVOLC** ([grant 101044772](https://cordis.europa.eu/project/id/101044772)).
 
 GLASS operates within the **National Research Council of Italy ([CNR](https://www.cnr.it/en))**
-at the Institute of Science, Technology and Sustainability for Ceramics
-([ISSMC](https://www.issmc.cnr.it/en/)).
+at the Institute of Geosciences ([GEO](https://www.cnr.it/it/istituto/134)).
 
 **Research focus:** physicochemical behaviour of silicate melts, magmas, and glasses,
 with emphasis on volcanic processes, eruption dynamics, and advanced materials design.
 
-**Principal Investigator:** [Danilo Di Genova](https://www.danilodigenova.org/) (Research Director at CNR-ISSMC)  
+**Principal Investigator:** [Danilo Di Genova](https://www.danilodigenova.org/) (Research Director at CNR-GEO)  
 📧 [melvis@danilodigenova.org](mailto:melvis@danilodigenova.org)
         """)
     with _g2:
@@ -703,7 +693,7 @@ The code of this version (v1.2.1) is archived on Zenodo:
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23595335.svg)](https://doi.org/10.5281/zenodo.23595335)
 
 and the relevant model references shown in each module (see sidebar).
-Please also acknowledge the **GLASS laboratory** (CNR-ISSMC, Rome, Italy)
+Please also acknowledge the **GLASS laboratory** (CNR-GEO, Rome, Italy)
 and the **ERC Consolidator Grant NANOVOLC** (grant 101044772).
     """)
 

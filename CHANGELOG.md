@@ -1,9 +1,10 @@
 # Changelog
 
-## Citation update (2026-12-28, after the v1.2.1 release)
+## Citation and affiliation update (2026-12-28, after the v1.2.1 release)
 
 Text only: the page, the BibTeX entry, the footer of the Excel files and the README now cite the published article,
-Di Genova (2026), Computers & Geosciences, 106349, doi:10.1016/j.cageo.2026.106349. The version stays 1.2.1 and no
+Di Genova (2026), Computers & Geosciences, 106349, doi:10.1016/j.cageo.2026.106349. The affiliation is
+now the Institute of Geosciences (CNR-GEO), as in the article. The version stays 1.2.1 and no
 computed value changes. The v1.2.1 tag and the Zenodo archive are not modified.
 
 ## v1.2.1 (2026-10-23)
