@@ -2,7 +2,7 @@
 
 **A volcanic melt viscosity platform**
 
-[![DOI](https://img.shields.io/badge/preprint%20DOI-10.31223%2FX5F806-blue)](https://doi.org/10.31223/X5F806)
+[![DOI](https://img.shields.io/badge/article%20DOI-10.1016%2Fj.cageo.2026.106349-blue)](https://doi.org/10.1016/j.cageo.2026.106349)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19945908.svg)](https://doi.org/10.5281/zenodo.19945908)
 
 Developed by the [GLASS laboratory](https://www.danilodigenova.org/glass-laboratory/), CNR-ISSMC (now CNR-GEO), Rome, Italy  
@@ -10,8 +10,8 @@ ERC Consolidator Grant NANOVOLC (grant 101044772)
 **Principal Investigator:** Danilo Di Genova — [danilo.digenova@cnr.it](mailto:danilo.digenova@cnr.it)
 
 > **This repository is frozen at MELVIS v1.2.1** (v1.2.0, the first public release, with two bug fixes; see CHANGELOG.md), the version described in
-> Di Genova, D. (in review), *Computers & Geosciences*; preprint on EarthArXiv,
-> [doi:10.31223/X5F806](https://doi.org/10.31223/X5F806).
+> Di Genova, D. (2026), *Computers & Geosciences*, 106349,
+> [doi:10.1016/j.cageo.2026.106349](https://doi.org/10.1016/j.cageo.2026.106349) (preprint on EarthArXiv, [doi:10.31223/X5F806](https://doi.org/10.31223/X5F806)).
 > The code here stays open source under the MIT licence and is archived on Zenodo
 > ([doi:10.5281/zenodo.19945908](https://doi.org/10.5281/zenodo.19945908), all versions).
 > Later versions of MELVIS (v1.3 and above: the life of a magma, the world map of volcanic melts, ascent modelling,
@@ -110,7 +110,7 @@ An example file (`Example_compositions.csv`) is included.
 
 If you use MELVIS in your research, please cite:
 
-> Di Genova, D. (2026). *MELVIS: An open-source web application for computing and modelling the viscosity of volcanic melts*. EarthArXiv (preprint). https://doi.org/10.31223/X5F806
+> Di Genova, D. (2026). *MELVIS: An open-source web application for computing and modelling the viscosity of volcanic melts*. *Computers & Geosciences*, 106349. https://doi.org/10.1016/j.cageo.2026.106349
 
 The code of this repository (v1.2.1) is archived on Zenodo:
 
